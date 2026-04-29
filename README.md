@@ -1,2 +1,2 @@
-# hospital-management-system
-"Python Project for  Hospital management"
+# hospital-management-syst.
+Digital literacy Project for  Hospital management"
